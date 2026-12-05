@@ -596,7 +596,7 @@
 
 ## cli 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 - [masumedb/masume](https://github.com/masumedb/masume) - Terminal database client with AI chat and an MCP server
 - [ratatui/ratatui](https://github.com/ratatui/ratatui) - A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
@@ -1205,7 +1205,7 @@
 
 ## go 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 - [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) - A powerful little TUI framework 🏗
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [programmersd21/flow](https://github.com/programmersd21/flow) - see ur network breathe
@@ -1227,7 +1227,7 @@
 
 ## golang 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 - [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) - A powerful little TUI framework 🏗
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [programmersd21/flow](https://github.com/programmersd21/flow) - see ur network breathe
@@ -1465,7 +1465,7 @@
 
 ## instagram 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 
 ## ios 
 
@@ -2327,6 +2327,7 @@
 
 ## others 
 
+- [ArthurHeitmann/arctic_shift](https://github.com/ArthurHeitmann/arctic_shift) - Making Reddit data accessible to researchers, moderators and everyone else.  Interact with the data through large dumps, an API or web interface.
 - [llmsforall/millie-runtime](https://github.com/llmsforall/millie-runtime) - 
 - [phoboslab/pl_synth](https://github.com/phoboslab/pl_synth) - A synthesizer and tracker software for native C/C++ and JS
 - [niker/pi-voluntary-compaction](https://github.com/niker/pi-voluntary-compaction) - Voluntary agent-driven context compaction suite for Pi harness.
@@ -2810,7 +2811,7 @@
 
 ## privacy 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 - [GabrieleLozupone/kokon](https://github.com/GabrieleLozupone/kokon) - Edit photos by describing the change, on your own GPU. A free, open-source alternative to Nano Banana and ChatGPT image editing: photos stay on your computer, no daily limit. One installer for Windows
 - [NeelM0906/Mference](https://github.com/NeelM0906/Mference) - Private AI app for the Mac: chat with your files, find files by what is in them, mail, calendar and notes, on models that run on your Mac: Qwen 3.6 35B-A3B, Inkling 2 Mini, Bonsai 27B, Qwen 3.8 27B an
 - [amd/gaia](https://github.com/amd/gaia) - Build AI agents for your PC
@@ -3129,7 +3130,7 @@
 
 ## self-hosted 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 - [wey-gu/ducter](https://github.com/wey-gu/ducter) - A personal AI for builders. It runs your AI agents on your own computers or servers, and you hear only what matters.
 - [blinkospace/blinko](https://github.com/blinkospace/blinko) - An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .
 - [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) - A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search
@@ -3302,7 +3303,7 @@
 
 ## telegram 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 
 ## tensorflow 
 
@@ -3311,7 +3312,7 @@
 
 ## terminal 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 - [ratatui/ratatui](https://github.com/ratatui/ratatui) - A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
 - [matthart1983/diskwatch](https://github.com/matthart1983/diskwatch) - Read-only disk diagnostics in your terminal. Inspect activity, capacity, health and busy files.
@@ -3372,7 +3373,7 @@
 
 ## tui 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 - [clarkarch/tfm-tui](https://github.com/clarkarch/tfm-tui) - 🖱️ Modern mouse-first terminal file manager
 - [masumedb/masume](https://github.com/masumedb/masume) - Terminal database client with AI chat and an MCP server
 - [ratatui/ratatui](https://github.com/ratatui/ratatui) - A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
@@ -3693,7 +3694,7 @@
 
 ## whatsapp 
 
-- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges,
+- [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 
 ## windows 
 
