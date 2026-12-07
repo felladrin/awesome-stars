@@ -1912,7 +1912,7 @@
 - [GabrieleLozupone/kokon](https://github.com/GabrieleLozupone/kokon) - Edit photos by describing the change, on your own GPU. A free, open-source alternative to Nano Banana and ChatGPT image editing: photos stay on your computer, no daily limit. One installer for Windows
 - [FuJacob/cotabby](https://github.com/FuJacob/cotabby) - Cotabby is local AI autocomplete for your entire Mac. Open source. On device. Everywhere you type.
 - [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) - Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI mo
-- [NeelM0906/Mference](https://github.com/NeelM0906/Mference) - Private AI app for the Mac: chat with your files, find files by what is in them, mail, calendar and notes, on models that run on your Mac: Qwen 3.6 35B-A3B, Inkling 2 Mini, Bonsai 27B, Qwen 3.8 27B an
+- [NeelM0906/Mference](https://github.com/NeelM0906/Mference) - Private AI app for the Mac: chat with your files, find files by what is in them, mail, calendar and notes, on models that run on your Mac: Qwen 4 35B-A3B, Inkling 2 Mini, MiniCPM5 15B, Bonsai 27B, Qwe
 - [elio-fm/elio](https://github.com/elio-fm/elio) - Snappy, batteries-included terminal file manager.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook
@@ -2327,8 +2327,9 @@
 
 ## others 
 
+- [paperniuk/splash](https://github.com/paperniuk/splash) - Unofficial M1/M2 port of Inco's Splash (upstream is M3+ only): Metal kernels written for Apple7/8 GPUs, prebuilt releases.
 - [ArthurHeitmann/arctic_shift](https://github.com/ArthurHeitmann/arctic_shift) - Making Reddit data accessible to researchers, moderators and everyone else.  Interact with the data through large dumps, an API or web interface.
-- [llmsforall/millie-runtime](https://github.com/llmsforall/millie-runtime) - 
+- [llmsforall/millie-runtime](https://github.com/llmsforall/millie-runtime) - A software for running the Millie series of LLMs, which are post trained for on device use.
 - [phoboslab/pl_synth](https://github.com/phoboslab/pl_synth) - A synthesizer and tracker software for native C/C++ and JS
 - [niker/pi-voluntary-compaction](https://github.com/niker/pi-voluntary-compaction) - Voluntary agent-driven context compaction suite for Pi harness.
 - [True2456/qwen-ane](https://github.com/True2456/qwen-ane) - Run Qwen3.8-Flash-Next and Qwen3.8-27B on Apple Silicon Neural Engine
@@ -2813,7 +2814,7 @@
 
 - [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 - [GabrieleLozupone/kokon](https://github.com/GabrieleLozupone/kokon) - Edit photos by describing the change, on your own GPU. A free, open-source alternative to Nano Banana and ChatGPT image editing: photos stay on your computer, no daily limit. One installer for Windows
-- [NeelM0906/Mference](https://github.com/NeelM0906/Mference) - Private AI app for the Mac: chat with your files, find files by what is in them, mail, calendar and notes, on models that run on your Mac: Qwen 3.6 35B-A3B, Inkling 2 Mini, Bonsai 27B, Qwen 3.8 27B an
+- [NeelM0906/Mference](https://github.com/NeelM0906/Mference) - Private AI app for the Mac: chat with your files, find files by what is in them, mail, calendar and notes, on models that run on your Mac: Qwen 4 35B-A3B, Inkling 2 Mini, MiniCPM5 15B, Bonsai 27B, Qwe
 - [amd/gaia](https://github.com/amd/gaia) - Build AI agents for your PC
 - [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) - Google Chromium, sans integration with Google
 - [flatsiedatsie/papeg_ai](https://github.com/flatsiedatsie/papeg_ai) - Code for Papeg.ai
@@ -3274,7 +3275,7 @@
 ## swift 
 
 - [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) - Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI mo
-- [NeelM0906/Mference](https://github.com/NeelM0906/Mference) - Private AI app for the Mac: chat with your files, find files by what is in them, mail, calendar and notes, on models that run on your Mac: Qwen 3.6 35B-A3B, Inkling 2 Mini, Bonsai 27B, Qwen 3.8 27B an
+- [NeelM0906/Mference](https://github.com/NeelM0906/Mference) - Private AI app for the Mac: chat with your files, find files by what is in them, mail, calendar and notes, on models that run on your Mac: Qwen 4 35B-A3B, Inkling 2 Mini, MiniCPM5 15B, Bonsai 27B, Qwe
 - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook
 - [kiwix/kiwix-apple](https://github.com/kiwix/kiwix-apple) - Kiwix for iOS, iPadOS & macOS
 - [iina/iina](https://github.com/iina/iina) - The modern video player for macOS.
@@ -3289,7 +3290,7 @@
 
 ## swiftui 
 
-- [NeelM0906/Mference](https://github.com/NeelM0906/Mference) - Private AI app for the Mac: chat with your files, find files by what is in them, mail, calendar and notes, on models that run on your Mac: Qwen 3.6 35B-A3B, Inkling 2 Mini, Bonsai 27B, Qwen 3.8 27B an
+- [NeelM0906/Mference](https://github.com/NeelM0906/Mference) - Private AI app for the Mac: chat with your files, find files by what is in them, mail, calendar and notes, on models that run on your Mac: Qwen 4 35B-A3B, Inkling 2 Mini, MiniCPM5 15B, Bonsai 27B, Qwe
 - [sindresorhus/Plash](https://github.com/sindresorhus/Plash) - 💦 Make any website your Mac desktop wallpaper
 - [MochiDiffusion/MochiDiffusion](https://github.com/MochiDiffusion/MochiDiffusion) - Run Stable Diffusion on Mac natively
 - [sindresorhus/System-Color-Picker](https://github.com/sindresorhus/System-Color-Picker) - 🎨 The macOS color picker as an app with more features
