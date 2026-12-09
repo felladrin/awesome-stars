@@ -209,6 +209,7 @@
 - [ruby](#ruby)
 - [rust](#rust)
 - [sass](#sass)
+- [science](#science)
 - [scikit-learn](#scikit-learn)
 - [security](#security)
 - [security-tools](#security-tools)
@@ -378,6 +379,7 @@
 
 ## ai-agents 
 
+- [gal064/muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git.
 - [wey-gu/ducter](https://github.com/wey-gu/ducter) - A personal AI for builders. It runs your AI agents on your own computers or servers, and you hear only what matters.
 - [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom) - AI agents that know you and your work, in a chat app anyone can use. Open source, any model, self-host or hosted.
 - [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) - A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, plus common attempts to access sensitive files, before a tool call runs. Supports Amp Code, Antigravity 
@@ -412,6 +414,7 @@
 
 ## android 
 
+- [gal064/muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git.
 - [wey-gu/ducter](https://github.com/wey-gu/ducter) - A personal AI for builders. It runs your AI agents on your own computers or servers, and you hear only what matters.
 - [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) - FreeRDP is a free remote desktop protocol library and clients
 - [tldr-pages/tldr](https://github.com/tldr-pages/tldr) - Collaborative cheatsheets for console commands 📚.
@@ -588,6 +591,7 @@
 
 ## claude-code 
 
+- [gal064/muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git.
 - [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) - An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
 - [gracelungu/cosprite](https://github.com/gracelungu/cosprite) - Cooperative sprite making with AI
 - [wey-gu/ducter](https://github.com/wey-gu/ducter) - A personal AI for builders. It runs your AI agents on your own computers or servers, and you hear only what matters.
@@ -836,6 +840,7 @@
 
 ## developer-tools 
 
+- [gal064/muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git.
 - [wey-gu/ducter](https://github.com/wey-gu/ducter) - A personal AI for builders. It runs your AI agents on your own computers or servers, and you hear only what matters.
 - [aminueza/azure-devops-extension-mock](https://github.com/aminueza/azure-devops-extension-mock) - Jest mock for the Azure DevOps Extension SDK & REST API, test extensions without a live org.
 - [trasta298/keifu](https://github.com/trasta298/keifu) - Git genealogy, untangled. A TUI for navigating commit graphs with color and clarity.
@@ -1070,7 +1075,6 @@
 - [rune/rune](https://github.com/rune/rune) - Build multiplayer web games played by millions! 👾 You focus on your game, Rune handles everything else, incl. backend and networking 🚀 Make your game using JavaScript / TypeScript and any frontend web
 - [RSamaium/RPG-JS](https://github.com/RSamaium/RPG-JS) - Framework to create an RPG or MMORPG (with the same code) in the browser with Typescript
 - [zsombro/youngblood](https://github.com/zsombro/youngblood) - A simple game development framework for web browsers.
-- [atomicptr/dauntless-builder-reforged](https://github.com/atomicptr/dauntless-builder-reforged) - [Reforged Version] Create and share Dauntless builds with your friends!
 - [diasurgical/devilution](https://github.com/diasurgical/devilution) - Diablo devolved - magic behind the 1996 computer game
 - [mapeditor/tiled](https://github.com/mapeditor/tiled) - Flexible level editor
 - [pixijs/pixijs](https://github.com/pixijs/pixijs) - The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
@@ -1790,6 +1794,7 @@
 
 ## linux 
 
+- [gal064/muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git.
 - [wey-gu/ducter](https://github.com/wey-gu/ducter) - A personal AI for builders. It runs your AI agents on your own computers or servers, and you hear only what matters.
 - [GabrieleLozupone/kokon](https://github.com/GabrieleLozupone/kokon) - Edit photos by describing the change, on your own GPU. A free, open-source alternative to Nano Banana and ChatGPT image editing: photos stay on your computer, no daily limit. One installer for Windows
 - [matthart1983/diskwatch](https://github.com/matthart1983/diskwatch) - Read-only disk diagnostics in your terminal. Inspect activity, capacity, health and busy files.
@@ -1929,6 +1934,7 @@
 
 ## macos 
 
+- [gal064/muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git.
 - [jundot/omlx](https://github.com/jundot/omlx) - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 - [wey-gu/ducter](https://github.com/wey-gu/ducter) - A personal AI for builders. It runs your AI agents on your own computers or servers, and you hear only what matters.
 - [GabrieleLozupone/kokon](https://github.com/GabrieleLozupone/kokon) - Edit photos by describing the change, on your own GPU. A free, open-source alternative to Nano Banana and ChatGPT image editing: photos stay on your computer, no daily limit. One installer for Windows
@@ -2888,7 +2894,6 @@
 ## pwa 
 
 - [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) - Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
-- [atomicptr/dauntless-builder-reforged](https://github.com/atomicptr/dauntless-builder-reforged) - [Reforged Version] Create and share Dauntless builds with your friends!
 - [SnapDrop/snapdrop](https://github.com/SnapDrop/snapdrop) - A Progressive Web App for local file sharing
 - [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) - API Documentation Browser
 
@@ -3001,7 +3006,6 @@
 - [nfrasser/linkifyjs](https://github.com/nfrasser/linkifyjs) - JavaScript plugin for finding links in plain-text and converting them to HTML &lt;a&gt; tags.
 - [gitify-app/gitify](https://github.com/gitify-app/gitify) - Git notifications on your menu bar. Available on macOS, Windows & Linux.
 - [oven-sh/bun](https://github.com/oven-sh/bun) - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
-- [atomicptr/dauntless-builder-reforged](https://github.com/atomicptr/dauntless-builder-reforged) - [Reforged Version] Create and share Dauntless builds with your friends!
 - [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) - Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.
 - [bndw/wifi-card](https://github.com/bndw/wifi-card) - 📶 Print a QR code for connecting to your WiFi (wificard.io)
 - [segmentio/evergreen](https://github.com/segmentio/evergreen) - 🌲 Evergreen React UI Framework by Segment
@@ -3090,6 +3094,7 @@
 
 ## rust 
 
+- [gal064/muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git.
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 - [ratatui/ratatui](https://github.com/ratatui/ratatui) - A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
 - [matthart1983/diskwatch](https://github.com/matthart1983/diskwatch) - Read-only disk diagnostics in your terminal. Inspect activity, capacity, health and busy files.
@@ -3125,6 +3130,10 @@
 
 - [fontsource/fontsource](https://github.com/fontsource/fontsource) - Self-host Open Source fonts in neatly bundled NPM packages.
 - [RyanFitzgerald/devportfolio](https://github.com/RyanFitzgerald/devportfolio) - A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to showcase their skills, experience, and projects in a clean, professional way.
+
+## science 
+
+- [modelscope/modelscope](https://github.com/modelscope/modelscope) - ModelScope: bring the notion of Model-as-a-Service to life.
 
 ## scikit-learn 
 
@@ -3335,6 +3344,7 @@
 
 ## terminal 
 
+- [gal064/muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git.
 - [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) - WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 - [ratatui/ratatui](https://github.com/ratatui/ratatui) - A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
@@ -3474,7 +3484,6 @@
 - [JustinBeckwith/linkinator](https://github.com/JustinBeckwith/linkinator) - Broken link checker that crawls websites and validates links. Find broken links, dead links, and invalid URLs in websites, documentation, and local files. Perfect for SEO audits and CI/CD.
 - [nenjack/check2d](https://github.com/nenjack/check2d) - Points, Lines, Boxes, Polygons (also hollow), Ellipses, Circles. RayCasting, offsets, rotation, scaling, bounding box padding, flags for static and ghost/trigger bodies
 - [oven-sh/bun](https://github.com/oven-sh/bun) - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
-- [atomicptr/dauntless-builder-reforged](https://github.com/atomicptr/dauntless-builder-reforged) - [Reforged Version] Create and share Dauntless builds with your friends!
 - [ranyitz/qnm](https://github.com/ranyitz/qnm) - :mag: cli utility for querying the node_modules directory
 - [EvandroLG/ts-audio](https://github.com/EvandroLG/ts-audio) - :musical_score: ts-audio is an agnostic library that makes it easy to work with AudioContext and create audio playlists in the browser
 - [honojs/hono](https://github.com/honojs/hono) - Web framework built on Web Standards
@@ -3701,7 +3710,6 @@
 ## webapp 
 
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - A fancy self-hosted monitoring tool
-- [atomicptr/dauntless-builder-reforged](https://github.com/atomicptr/dauntless-builder-reforged) - [Reforged Version] Create and share Dauntless builds with your friends!
 - [tipsy/profile-summary-for-github](https://github.com/tipsy/profile-summary-for-github) - Tool for visualizing GitHub profiles
 
 ## webpack 
