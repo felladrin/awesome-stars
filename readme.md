@@ -2375,7 +2375,7 @@
 - [ArthurHeitmann/arctic_shift](https://github.com/ArthurHeitmann/arctic_shift) - Making Reddit data accessible to researchers, moderators and everyone else.  Interact with the data through large dumps, an API or web interface.
 - [llmsforall/millie-runtime](https://github.com/llmsforall/millie-runtime) - A software for running the Millie series of LLMs, which are post trained for on device use.
 - [phoboslab/pl_synth](https://github.com/phoboslab/pl_synth) - A synthesizer and tracker software for native C/C++ and JS
-- [niker/pi-voluntary-compaction](https://github.com/niker/pi-voluntary-compaction) - Voluntary agent-driven context compaction suite for Pi harness.
+- [niker/pi-voluntary-compaction](https://github.com/niker/pi-voluntary-compaction) - Agent-driven context management and garbage collection suite. No compaction is needed with this installed.
 - [True2456/qwen-ane](https://github.com/True2456/qwen-ane) - Run Qwen3.8-Flash-Next and Qwen3.8-27B on Apple Silicon Neural Engine
 - [QwenLM/Qwen-Live-Harness](https://github.com/QwenLM/Qwen-Live-Harness) - An open-source agent harness powered by the Qwen Omni Realtime API—see, hear, and act, with built-in memory.
 - [tarwin/tinyjsapp](https://github.com/tarwin/tinyjsapp) - Build native apps in JS. Backend, frontend. ~5Mb.
